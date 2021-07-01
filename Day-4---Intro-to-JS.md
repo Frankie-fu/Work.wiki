@@ -10,4 +10,4 @@ Today we learned ...
 8. document.getElementById()
 9. innerHTML
 
-This is the [link](https://frankie-fu.github.io/Work/jstest/)
+This is the [link](https://frankie-fu.github.io/Work/jstest)
